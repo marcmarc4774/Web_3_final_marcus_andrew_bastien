@@ -1,6 +1,11 @@
 @import "tailwindcss";
 @import "@fontsource-variable/caveat";
 @plugin "daisyui";
+@plugin "daisyui" {
+  themes:
+    cupcake --default,
+    synthwave --prefersdark;
+}
 
 body {
   font-family: "Caveat Variable", cursive;
