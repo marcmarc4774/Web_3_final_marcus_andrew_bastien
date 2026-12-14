@@ -63,28 +63,51 @@
       </nav>
     </header>
   </head>
-  <!-- dégradé temporaire (et cool) -->
-  <body class="bg-gradient-to-b from-[#fef3c7] to-[#07F8EF]">
-    <main class="flex flex-col items-center justify-center gap-4 p-4">
-      PLaceholder Content
 
-      <h1 class="text-6xl font-bold">Runscape</h1>
-      <p class="text-3xl">
-        Runscape est un jeu de platforme et de survie où vous devez rammasser
-        des pièces et éviter des ennenies pour atteindre la fin du niveau.
-      </p>
-      <iframe
-        frameborder="0"
-        src="https://itch.io/embed-upload/21267114?color=b3bbfe"
-        allowfullscreen=""
-        width="1200"
-        height="600"
-        ><a href="https://marcusislost.itch.io/runscape"
-          >Play Runscape on itch.io</a
-        ></iframe
+  <body class="bg-base-100">
+    <main class="flex flex-col items-center justify-center">
+      <div
+        class="flex flex-row items-start justify-start hero bg-base-200 h-full"
       >
+        <div
+          class="hero-content w-screen justify-between m-16 flex-col lg:flex-row-reverse"
+        >
+          <img
+            class="rounded-lg shadow-2xl"
+            src="src/assets/image/oomie_pose_saut.svg"
+            alt="oomie en pose de saut"
+            width="400"
+          />
 
-      <img src="https://placehold.co/600x400" alt="placeholder image" />
+          <div>
+            <h1 class="text-6xl font-bold">Runscape!</h1>
+            <p class="py-6 text-4xl w-150 text-wrap">
+              Runscape est un jeu de plateforme en 3D où vous devez ramasser
+              toutes les pièces d'or et éviter les ennemis pour atteindre la fin
+              du niveau.
+            </p>
+          </div>
+        </div>
+      </div>
+      <section id="Lancement" class="">
+        <h1 class="text-6xl font-bold">Lancement</h1>
+
+        <ul>
+          <li><p>Date de sortie: 3 décembre 2026</p></li>
+          <li><p>Plateforme: PC</p></li>
+          <li>
+            <iframe
+              frameborder="0"
+              src="https://itch.io/embed/5401166?border_width=2"
+              width="554"
+              height="169"
+              ><a href="https://marcusislost.itch.io/runscape"
+                >Runscape by MarcusIsLost</a
+              ></iframe
+            >
+          </li>
+        </ul>
+      </section>
     </main>
     <script type="module" src="/src/main.js"></script>
   </body>
@@ -93,18 +116,32 @@
     class="footer sm:footer-horizontal bg-base-200 text-base-content p-10"
   >
     <aside>
-      <p class="text-2xl">
+      <p class="text-2xl w-150 text-wrap">
         Projet étudiant réalisé par Marcus Andrew Bastien. Techniques
         d'intégration multimédia, Collège Montmorency. Non affilié aux
         titulaires des droits.
       </p>
     </aside>
     <nav>
-      <h6 class="footer-title">Services</h6>
-      <a class="link link-hover">Branding</a>
-      <a class="link link-hover">Design</a>
-      <a class="link link-hover">Marketing</a>
-      <a class="link link-hover">Advertisement</a>
+      <h6 class="footer-title">Liens utiles</h6>
+      <a
+        class="link link-hover text-xl"
+        href="https://github.com/marcmarc4774/Runscape"
+        target="_blank"
+        >Projet build GitHub</a
+      >
+      <a
+        class="link link-hover text-xl"
+        href="https://marcusislost.itch.io/runscape"
+        target="_blank"
+        >Page Itch.io</a
+      >
+      <a
+        class="link link-hover text-xl"
+        href="https://github.com/marcmarc4774/projet_final_inter_ludique"
+        target="_blank"
+        >Page Github du jeu</a
+      >
     </nav>
   </footer>
 </html>
