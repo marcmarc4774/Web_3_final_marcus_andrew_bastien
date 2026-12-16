@@ -1,9 +1,10 @@
 @import "tailwindcss";
 @import "@fontsource-variable/caveat";
-@plugin "daisyui";
+@import barba from "@barba/core";
+@import @plugin "daisyui";
 @plugin "daisyui" {
   themes:
-    cupcake --default,
+    light --default,
     synthwave --prefersdark;
 }
 
