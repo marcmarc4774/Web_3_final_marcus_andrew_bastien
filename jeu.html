@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-theme="cupcake">
+<html lang="fr" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <link
@@ -13,7 +13,11 @@
     <header>
       <nav class="navbar bg-base-100 shadow-sm">
         <div class="flex-1">
-          <a href="./index.html" class="btn btn-ghost text-4xl">
+          <a
+            href="./index.html"
+            class="btn btn-ghost text-4xl"
+            id="logo-btn-jeu"
+          >
             <img
               src="./src/assets/image/oomie_favicon.svg"
               alt="logo"
@@ -23,12 +27,16 @@
         </div>
         <div class="flex-none">
           <ul class="menu menu-horizontal text-2xl px-1 gap-4">
-            <li class="btn btn-primary"><a href="./jeu.html">Jeu</a></li>
-            <li class="btn btn-primary">
+            <li class="btn btn-primary" id="jeu-btn">
+              <a href="./jeu.html">Jeu</a>
+            </li>
+            <li class="btn btn-primary" id="contact-btn">
               <a href="./contact.html">Contact</a>
             </li>
             <li>
-              <button class="btn btn-primary">Faire jouer la musique</button>
+              <button class="btn btn-primary" id="music-btn">
+                Faire jouer la musique
+              </button>
             </li>
             <li>
               <label class="swap swap-rotate">
@@ -67,10 +75,40 @@
       </nav>
     </header>
   </head>
-  <body>
+
+  <body
+    class="bg-[url(./src/assets/image/Sky0008_Day.png)] bg-cover bg-no-repeat bg-center"
+  >
     <main
-      class="h-screen w-screen flex flex-col items-center justify-center gap-4"
-    ></main>
+      class="h-screen w-screen flex flex-col items-center justify-start gap-4"
+    >
+      <h1 class="text-6xl font-bold">L'univers de Runscape</h1>
+      <div class="description">
+        <p class="text-3xl font-bold w-150 text-wrap text-center">
+          Dans l'univers de Runscape, vous devez ramasser toutes les pièces d'or
+          pour passer au niveau suivant tout en évitant les ennemis.
+          <kbd class="kbd">W</kbd>,<kbd class="kbd">A</kbd>,<kbd class="kbd"
+            >S</kbd
+          >,<kbd class="kbd">D</kbd> pour se déplacer et
+          <kbd class="kbd">Espace</kbd> pour sauter. Le concept s'inspire de
+          <a
+            class="link link-hover"
+            href="https://peeblo.itch.io/wegas-challenge"
+            target="_blank"
+            >Wega's Challenge par Peeblo</a
+          >.
+        </p>
+      </div>
+      <div class="flex flex-col items-center justify-center gap-4">
+        <h2 class="text-4xl font-bold">Niveau 1</h2>
+        <img
+          width="740"
+          height="460"
+          src="./src/assets/image/Niv1.png"
+          alt="Niveau 1 de Runscape"
+        />
+      </div>
+    </main>
     <script type="module" src="/src/main.js"></script>
   </body>
 

@@ -13,7 +13,11 @@
     <header>
       <nav class="navbar bg-base-100 shadow-sm">
         <div class="flex-1">
-          <a href="./index.html" class="btn btn-ghost text-4xl">
+          <a
+            href="./index.html"
+            class="btn btn-ghost text-4xl"
+            id="logo-btn-contact"
+          >
             <img
               src="./src/assets/image/oomie_favicon.svg"
               alt="logo"
@@ -23,12 +27,16 @@
         </div>
         <div class="flex-none">
           <ul class="menu menu-horizontal text-2xl px-1 gap-4">
-            <li class="btn btn-primary"><a href="./jeu.html">Jeu</a></li>
-            <li class="btn btn-primary">
+            <li class="btn btn-primary" id="jeu-btn">
+              <a href="./jeu.html">Jeu</a>
+            </li>
+            <li class="btn btn-primary" id="contact-btn">
               <a href="./contact.html">Contact</a>
             </li>
             <li>
-              <button class="btn btn-primary">Faire jouer la musique</button>
+              <button class="btn btn-primary" id="music-btn">
+                Faire jouer la musique
+              </button>
             </li>
             <li>
               <label class="swap swap-rotate">

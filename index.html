@@ -2,14 +2,22 @@
 <html lang="fr" data-theme="cupcake">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="./public/oomie_favicon.svg" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="./src/assets/image/oomie_favicon.svg"
+    />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Accueil | Runscape</title>
     <link rel="stylesheet" href="./src/style.css" />
     <header>
-      <nav class="navbar bg-base-100 shadow-sm">
+      <nav class="navbar shadow-sm">
         <div class="flex-1">
-          <a href="./index.html" class="btn btn-ghost text-4xl">
+          <a
+            href="./index.html"
+            class="btn btn-ghost text-4xl"
+            id="logo-btn-index"
+          >
             <img
               src="./src/assets/image/oomie_favicon.svg"
               alt="logo"
@@ -19,12 +27,16 @@
         </div>
         <div class="flex-none">
           <ul class="menu menu-horizontal text-2xl px-1 gap-4">
-            <li class="btn btn-primary"><a href="./jeu.html">Jeu</a></li>
-            <li class="btn btn-primary">
+            <li class="btn btn-primary" id="jeu-btn">
+              <a href="./jeu.html">Jeu</a>
+            </li>
+            <li class="btn btn-primary" id="contact-btn">
               <a href="./contact.html">Contact</a>
             </li>
             <li>
-              <button class="btn btn-primary">Faire jouer la musique</button>
+              <button class="btn btn-primary" id="music-btn">
+                Faire jouer la musique
+              </button>
             </li>
             <li>
               <label class="swap swap-rotate">
@@ -67,12 +79,13 @@
   <body class="bg-base-100">
     <main class="flex flex-col items-center justify-center">
       <div
-        class="flex flex-row items-start justify-evenly hero bg-base-200 h-full w-full"
+        class="flex flex-row items-center justify-around hero bg-base-200 h-full w-full"
       >
         <div
-          class="hero-content w-screen justify-end m-16 flex-col lg:flex-row-reverse"
+          class="hero-content w-screen justify-between m-16 flex-col lg:flex-row-reverse"
         >
           <img
+            id="oomie-saut"
             class="rounded-lg shadow-2xl"
             src="src/assets/image/oomie_pose_saut.svg"
             alt="oomie en pose de saut"
@@ -89,10 +102,13 @@
           </div>
         </div>
       </div>
-      <section id="Lancement" class="">
+      <section
+        id="Lancement"
+        class="flex flex-col items-center justify-start m-16 gap-4"
+      >
         <h1 class="text-6xl font-bold">Lancement</h1>
 
-        <ul>
+        <ul class="text-4xl flex flex-col items-center justify-start gap-4">
           <li><p>Date de sortie: 3 décembre 2026</p></li>
           <li><p>Plateforme: PC</p></li>
           <li>
