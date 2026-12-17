@@ -33,7 +33,7 @@ gsap.fromTo(
     scrollTrigger: {
       trigger: "#lancement",
       start: "top 90%",
-      markers: true,
+
       toggleActions: "play none play reverse",
     },
   },
