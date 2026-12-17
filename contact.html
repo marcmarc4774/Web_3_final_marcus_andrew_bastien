@@ -12,7 +12,7 @@
     <link rel="stylesheet" href="./src/style.css" />
     <div data-barba="wrapper">
       <header class="sticky top-0 z-50 bg-base-100">
-        <nav class="navbar bg-base-100 shadow-sm">
+        <nav class="navbar px-2 md:px-4">
           <div class="flex-1">
             <a
               href="./index.html"
@@ -28,7 +28,7 @@
           </div>
           <div class="flex-none">
             <ul
-              class="menu menu-horizontal flex items-center text-2xl px-1 gap-4"
+              class="menu menu-horizontal flex items-center gap-1 text-base md:gap-4 md:text-xl"
             >
               <a class="btn btn-primary" id="jeu-btn" href="./jeu.html">
                 Jeu
@@ -90,7 +90,9 @@
         <div class="hero-content flex-col lg:flex-row-reverse">
           <div class="text-center lg:text-left">
             <h1 class="text-5xl font-bold">Abonnez-vous à l'infolettre!</h1>
-            <p class="py-6 text-2xl w-150 text-wrap text-center lg:text-left">
+            <p
+              class="mx-auto w-full max-w-xl py-6 text-lg text-center md:text-xl lg:text-left lg:text-2xl"
+            >
               Vous pouvez vous abonner à notre infolettre pour recevoir les
               dernières nouvelles et mises à jour sur Runscape. Remplissez le
               formulaire ci-dessous pour vous inscrire.
@@ -98,7 +100,7 @@
           </div>
           <form
             id="formulaire-contact"
-            class="flex flex-col gap-4 max-w-xl card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl p-8"
+            class="card w-full max-w-md shrink-0 bg-base-100 p-6 shadow-2xl md:p-8 gap-4"
           >
             <label class="floating-label">
               <span>Courriel</span>
@@ -146,7 +148,7 @@
     class="footer sm:footer-horizontal bg-base-200 text-base-content p-10 border-t border-base-300"
   >
     <aside>
-      <p class="text-2xl w-150 text-wrap">
+      <p class="w-full max-w-3xl text-xl font-bold md:text-2xl lg:text-3xl">
         Projet étudiant réalisé par Marcus Andrew Bastien. Techniques
         d'intégration multimédia, Collège Montmorency. Non affilié aux
         titulaires des droits.

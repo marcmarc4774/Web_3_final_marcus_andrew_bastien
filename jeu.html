@@ -12,7 +12,7 @@
     <link rel="stylesheet" href="./src/style.css" />
     <div data-barba="wrapper">
       <header class="sticky top-0 z-50 bg-base-100 border-b border-base-300">
-        <nav class="navbar shadow-sm">
+        <nav class="navbar px-2 md:px-4">
           <div class="flex-1">
             <a
               href="./index.html"
@@ -28,7 +28,7 @@
           </div>
           <div class="flex-none">
             <ul
-              class="menu menu-horizontal flex items-center text-2xl px-1 gap-4"
+              class="menu menu-horizontal flex items-center gap-1 text-base md:gap-4 md:text-xl"
             >
               <a
                 class="btn btn-primary"
@@ -87,13 +87,13 @@
 
   <body data-barba="wrapper">
     <main
-      class="h-screen w-screen flex flex-col items-center justify-start gap-4"
+      class="h-auto w-auto lg:h-screen w-screen flex flex-col items-center justify-start gap-4"
     >
       <div
         class="bg-base-200 w-full flex flex-col items-center justify-center gap-4 p-4"
       >
         <h1 class="text-6xl font-bold">L'univers de Runscape</h1>
-        <p class="text-3xl font-bold w-150 text-wrap text-center">
+        <p class="w-full max-w-3xl text-xl font-bold md:text-2xl lg:text-3xl">
           Dans l'univers de Runscape, vous devez ramasser toutes les pièces d'or
           pour passer au niveau suivant tout en évitant les ennemis.
           <kbd class="kbd">W</kbd>,<kbd class="kbd">A</kbd>,<kbd class="kbd"
@@ -110,19 +110,19 @@
       </div>
       <div
         id="niveaux"
-        class="flex flex-row items-center justify-center gap-4 m-4"
+        class="grid w-full grid-cols-1 gap-4 px-4 lg:grid-cols-3"
       >
         <div id="niveau1" class="hover-3d p-4">
           <div class="flex flex-col items-center justify-center">
             <h2 class="text-4xl font-bold p-4">Niveau 1</h2>
             <img
-              class="rounded-lg shadow-2xl"
-              width="640"
-              height="360"
+              class="h-auto w-full max-w-[640px] rounded-lg shadow-2xl"
               src="./src/assets/image/Niv1.png"
               alt="Niveau 1 de Runscape"
             />
-            <p class="text-xl font-bold p-4">
+            <p
+              class="w-full max-w-3xl text-xl font-bold md:text-2xl lg:text-3xl"
+            >
               Début simple, seulement 20 pièces d'or à ramasser.
             </p>
           </div>
@@ -144,13 +144,13 @@
           <div class="flex flex-col items-center justify-center">
             <h2 class="text-4xl font-bold p-4">Niveau 2</h2>
             <img
-              class="rounded-lg shadow-2xl"
-              width="640"
-              height="360"
+              class="h-auto w-full max-w-[640px] rounded-lg shadow-2xl"
               src="./src/assets/image/Niv2.png"
               alt="Niveau 2 de Runscape"
             />
-            <p class="text-xl font-bold p-4">
+            <p
+              class="w-full max-w-3xl text-xl font-bold md:text-2xl lg:text-3xl"
+            >
               Difficulté moyenne, 65 pièces d'or à ramasser.
             </p>
           </div>
@@ -173,18 +173,18 @@
           <div class="flex flex-col items-center justify-center">
             <h2 class="text-4xl font-bold p-4">Niveau 3</h2>
             <img
-              class="rounded-lg shadow-2xl"
-              width="640"
-              height="360"
+              class="h-auto w-full max-w-[640px] rounded-lg shadow-2xl"
               src="./src/assets/image/Niv3.png"
               alt="Niveau 3 de Runscape"
             />
-            <p class="text-xl font-bold text-center p-4">
+            <p
+              class="w-full max-w-3xl text-xl font-bold md:text-2xl lg:text-3xl"
+            >
               Difficulté moyenne, 51 pièces d'or à ramasser.
             </p>
           </div>
           <!-- content -->
-          <figure class="max-w-100 rounded-2xl p-4">
+          <figure class="h-auto md:max-w-100 rounded-2xl p-4">
             <img src="./src/assets/image/Niv3.png" hidden alt="3D card" />
           </figure>
           <!-- 8 empty divs needed for the 3D effect -->
@@ -199,52 +199,54 @@
         </div>
       </div>
     </main>
-    w
-    <section class="flex flex-col items-center justify-center">
+
+    <section class="md:h-auto w-auto flex flex-col items-center justify-center">
       <h1 id="demo-title" class="text-4xl font-bold p-4">Démo du niveau 1</h1>
       <video
+        src="./src/assets/videos/niv_1_runscape.mp4"
         id="demo"
-        class="rounded-xl m-4"
-        width="800"
-        src="/src/assets/videos/niv_1_runscape.mp4"
+        class="m-4 max-h-[70vh] w-full max-w-4xl rounded-xl"
         controls
         loop
         muted
-      ></video>
-    </section>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+      >
+        <script type="module" src="/src/main.js"></script>
 
-  <footer
-    class="footer sm:footer-horizontal text-base-content border-t border-base-300 bg-base-200 p-10"
-  >
-    <aside>
-      <p class="text-2xl w-150 text-wrap">
-        Projet étudiant réalisé par Marcus Andrew Bastien. Techniques
-        d'intégration multimédia, Collège Montmorency. Non affilié aux
-        titulaires des droits.
-      </p>
-    </aside>
-    <nav>
-      <h6 class="footer-title">Liens utiles</h6>
-      <a
-        class="link link-hover text-xl"
-        href="https://github.com/marcmarc4774/Runscape"
-        target="_blank"
-        >Projet build GitHub</a
-      >
-      <a
-        class="link link-hover text-xl"
-        href="https://marcusislost.itch.io/runscape"
-        target="_blank"
-        >Page Itch.io</a
-      >
-      <a
-        class="link link-hover text-xl"
-        href="https://github.com/marcmarc4774/projet_final_inter_ludique"
-        target="_blank"
-        >Page Github du jeu</a
-      >
-    </nav>
-  </footer>
+        <footer
+          class="footer sm:footer-horizontal text-base-content border-t border-base-300 bg-base-200 p-10"
+        >
+          <aside>
+            <p
+              class="w-full max-w-3xl text-xl font-bold md:text-2xl lg:text-3xl"
+            >
+              Projet étudiant réalisé par Marcus Andrew Bastien. Techniques
+              d'intégration multimédia, Collège Montmorency. Non affilié aux
+              titulaires des droits.
+            </p>
+          </aside>
+          <nav>
+            <h6 class="footer-title">Liens utiles</h6>
+            <a
+              class="link link-hover text-xl"
+              href="https://github.com/marcmarc4774/Runscape"
+              target="_blank"
+              >Projet build GitHub</a
+            >
+            <a
+              class="link link-hover text-xl"
+              href="https://marcusislost.itch.io/runscape"
+              target="_blank"
+              >Page Itch.io</a
+            >
+            <a
+              class="link link-hover text-xl"
+              href="https://github.com/marcmarc4774/projet_final_inter_ludique"
+              target="_blank"
+              >Page Github du jeu</a
+            >
+          </nav>
+        </footer>
+      </video>
+    </section>
+  </body>
 </html>

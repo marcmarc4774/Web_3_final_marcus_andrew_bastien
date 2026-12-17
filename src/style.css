@@ -1,6 +1,5 @@
 @import "tailwindcss";
 @import "@fontsource-variable/caveat";
-@import @plugin "daisyui";
 @plugin "daisyui" {
   themes:
     aqua --default,
