@@ -6,4 +6,8 @@
 
 IA utilisée: Copilot Fusion standard.
 fichier concernées : index.html, jeu.html, contact.html
-Prompt: explique-moi comment rendre les pages responsives avec les classes tailwind.
+
+## Prompt:
+
+1. explique-moi comment rendre les pages responsives avec les classes tailwind.
+2. explique moi pourquoi le footer ne s'affiche pas dans la page de jeu

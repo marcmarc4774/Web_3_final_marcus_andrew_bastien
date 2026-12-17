@@ -10,8 +10,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Jeu | Runscape</title>
     <link rel="stylesheet" href="./src/style.css" />
-    <div data-barba="wrapper">
-      <header class="sticky top-0 z-50 bg-base-100 border-b border-base-300">
+    <div class="sticky top-0 z-50 border-b-4" data-barba="wrapper">
+      <header class="bg-base-100 border-b border-base-300">
         <nav class="navbar px-2 md:px-4">
           <div class="flex-1">
             <a
@@ -209,44 +209,41 @@
         controls
         loop
         muted
-      >
-        <script type="module" src="/src/main.js"></script>
+      ></video>
+      <script type="module" src="/src/main.js"></script>
 
-        <footer
-          class="footer sm:footer-horizontal text-base-content border-t border-base-300 bg-base-200 p-10"
-        >
-          <aside>
-            <p
-              class="w-full max-w-3xl text-xl font-bold md:text-2xl lg:text-3xl"
-            >
-              Projet étudiant réalisé par Marcus Andrew Bastien. Techniques
-              d'intégration multimédia, Collège Montmorency. Non affilié aux
-              titulaires des droits.
-            </p>
-          </aside>
-          <nav>
-            <h6 class="footer-title">Liens utiles</h6>
-            <a
-              class="link link-hover text-xl"
-              href="https://github.com/marcmarc4774/Runscape"
-              target="_blank"
-              >Projet build GitHub</a
-            >
-            <a
-              class="link link-hover text-xl"
-              href="https://marcusislost.itch.io/runscape"
-              target="_blank"
-              >Page Itch.io</a
-            >
-            <a
-              class="link link-hover text-xl"
-              href="https://github.com/marcmarc4774/projet_final_inter_ludique"
-              target="_blank"
-              >Page Github du jeu</a
-            >
-          </nav>
-        </footer>
-      </video>
+      <footer
+        class="footer sm:footer-horizontal bg-base-200 text-base-content p-10"
+      >
+        <aside>
+          <p class="w-full max-w-3xl text-xl font-bold md:text-2xl lg:text-3xl">
+            Projet étudiant réalisé par Marcus Andrew Bastien. Techniques
+            d'intégration multimédia, Collège Montmorency. Non affilié aux
+            titulaires des droits.
+          </p>
+        </aside>
+        <nav>
+          <h6 class="footer-title">Liens utiles</h6>
+          <a
+            class="link link-hover text-xl"
+            href="https://github.com/marcmarc4774/Runscape"
+            target="_blank"
+            >Projet build GitHub</a
+          >
+          <a
+            class="link link-hover text-xl"
+            href="https://marcusislost.itch.io/runscape"
+            target="_blank"
+            >Page Itch.io</a
+          >
+          <a
+            class="link link-hover text-xl"
+            href="https://github.com/marcmarc4774/projet_final_inter_ludique"
+            target="_blank"
+            >Page Github du jeu</a
+          >
+        </nav>
+      </footer>
     </section>
   </body>
 </html>
