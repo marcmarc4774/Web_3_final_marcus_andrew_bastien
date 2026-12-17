@@ -1,6 +1,5 @@
 @import "tailwindcss";
 @import "@fontsource-variable/caveat";
-@import barba from "@barba/core";
 @import @plugin "daisyui";
 @plugin "daisyui" {
   themes:

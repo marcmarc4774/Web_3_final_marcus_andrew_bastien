@@ -16,7 +16,7 @@
           <div class="flex-1">
             <a
               href="./index.html"
-              class="btn btn-ghost text-4xl"
+              class="btn btn-ghost text-4xl h-16"
               id="logo-btn-jeu"
             >
               <img
@@ -30,7 +30,12 @@
             <ul
               class="menu menu-horizontal flex items-center text-2xl px-1 gap-4"
             >
-              <a class="btn btn-primary" id="jeu-btn" href="./jeu.html">
+              <a
+                class="btn btn-primary"
+                autofocus="true"
+                id="jeu-btn"
+                href="./jeu.html"
+              >
                 Jeu
               </a>
               <a class="btn btn-primary" id="contact-btn" href="./contact.html">
@@ -80,10 +85,8 @@
     </div>
   </head>
 
-  <body>
+  <body data-barba="wrapper">
     <main
-      data-barba="container"
-      data-barba-namespace="game"
       class="h-screen w-screen flex flex-col items-center justify-start gap-4"
     >
       <div
@@ -196,6 +199,19 @@
         </div>
       </div>
     </main>
+    w
+    <section class="flex flex-col items-center justify-center">
+      <h1 id="demo-title" class="text-4xl font-bold p-4">Démo du niveau 1</h1>
+      <video
+        id="demo"
+        class="rounded-xl m-4"
+        width="800"
+        src="/src/assets/videos/niv_1_runscape.mp4"
+        controls
+        loop
+        muted
+      ></video>
+    </section>
     <script type="module" src="/src/main.js"></script>
   </body>
 

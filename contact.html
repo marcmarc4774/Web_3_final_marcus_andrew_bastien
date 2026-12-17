@@ -16,7 +16,7 @@
           <div class="flex-1">
             <a
               href="./index.html"
-              class="btn btn-ghost text-4xl"
+              class="btn btn-ghost text-4xl h-16"
               id="logo-btn-contact"
             >
               <img
@@ -33,7 +33,12 @@
               <a class="btn btn-primary" id="jeu-btn" href="./jeu.html">
                 Jeu
               </a>
-              <a class="btn btn-primary" id="contact-btn" href="./contact.html">
+              <a
+                class="btn btn-primary"
+                autofocus="true"
+                id="contact-btn"
+                href="./contact.html"
+              >
                 Contact
               </a>
               <li>
@@ -79,12 +84,8 @@
       </header>
     </div>
   </head>
-  <body>
-    <main
-      data-barba="container"
-      data-barba-namespace="contact"
-      class="flex flex-col items-center justify-center"
-    >
+  <body data-barba="wrapper">
+    <main class="flex flex-col items-center justify-center">
       <div class="hero bg-base-200 min-h-screen">
         <div class="hero-content flex-col lg:flex-row-reverse">
           <div class="text-center lg:text-left">
@@ -135,9 +136,6 @@
 
             <div id="retour-envoi" role="alert"></div>
           </form>
-          
-            </div>
-          </div>
         </div>
       </div>
     </main>
