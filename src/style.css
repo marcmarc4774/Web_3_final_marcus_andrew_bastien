@@ -4,7 +4,7 @@
 @import @plugin "daisyui";
 @plugin "daisyui" {
   themes:
-    light --default,
+    aqua --default,
     synthwave --prefersdark;
 }
 

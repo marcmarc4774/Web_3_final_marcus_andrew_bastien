@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-theme="light">
+<html lang="fr" data-theme="aqua">
   <head>
     <meta charset="UTF-8" />
     <link
@@ -10,8 +10,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Jeu | Runscape</title>
     <link rel="stylesheet" href="./src/style.css" />
-    <header>
-      <nav class="navbar bg-base-100 shadow-sm">
+    <header class="">
+      <nav class="navbar shadow-sm">
         <div class="flex-1">
           <a
             href="./index.html"
@@ -26,13 +26,13 @@
           >
         </div>
         <div class="flex-none">
-          <ul class="menu menu-horizontal text-2xl px-1 gap-4">
-            <li class="btn btn-primary" id="jeu-btn">
-              <a href="./jeu.html">Jeu</a>
-            </li>
-            <li class="btn btn-primary" id="contact-btn">
-              <a href="./contact.html">Contact</a>
-            </li>
+          <ul
+            class="menu menu-horizontal flex items-center text-2xl px-1 gap-4"
+          >
+            <a class="btn btn-primary" id="jeu-btn" href="./jeu.html"> Jeu </a>
+            <a class="btn btn-primary" id="contact-btn" href="./contact.html">
+              Contact
+            </a>
             <li>
               <button class="btn btn-primary" id="music-btn">
                 Faire jouer la musique
@@ -76,9 +76,7 @@
     </header>
   </head>
 
-  <body
-    class="bg-[url(./src/assets/image/Sky0008_Day.png)] bg-cover bg-no-repeat bg-center"
-  >
+  <body>
     <main
       class="h-screen w-screen flex flex-col items-center justify-start gap-4"
     >
@@ -173,7 +171,7 @@
               src="./src/assets/image/Niv3.png"
               alt="Niveau 3 de Runscape"
             />
-            <p class="text-2xl font-bold">
+            <p class="text-2xl font-bold text-wrap text-center">
               Difficulté moyenne, 51 pièces d'or à ramasser, mais plus de
               distance à parcourir. Aussi, un ennemi différent qui suit le
               joueur partout.
@@ -199,7 +197,7 @@
   </body>
 
   <footer
-    class="footer sm:footer-horizontal bg-base-200 text-base-content p-10"
+    class="footer sm:footer-horizontal text-base-content border-t border-base-300 p-10"
   >
     <aside>
       <p class="text-2xl w-150 text-wrap">
